@@ -1,0 +1,19 @@
+# Excel files (don't commit workbooks with data)
+*.xlsx
+*.xlsm
+*.xlsb
+*.xls
+~$*
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# VBA export artifacts
+*.frx
+
+# Personal config
+config.ini
